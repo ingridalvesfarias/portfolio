@@ -753,3 +753,28 @@ body.dark-mode {
 .botao-tema:hover {
     transform: scale(1.1);
 }
+
+/* ===========================
+   AJUSTE DA TELA INICIAL
+   ===========================*/
+
+/* Computador: o texto ocupa só o lado esquerdo */
+@media (min-width: 769px) {
+    .principal>div {
+        max-width: 45%;
+    }
+}
+
+/* Celular: a imagem vai para baixo do botão */
+@media (max-width: 768px) {
+    .principal {
+        min-height: auto;
+    }
+
+    .computador-animado {
+        position: static;
+        width: 80%;
+        max-width: 320px;
+        margin: 0 auto;
+    }
+}
